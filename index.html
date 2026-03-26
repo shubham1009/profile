@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shubham Srivastava — Android Developer</title>
+  <title>Shubham Srivastava — Android Developer & Project Manager</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=JetBrains+Mono:wght@400;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
 
     /* =============================================
-       RESET & ROOT VARIABLES
+        RESET & ROOT VARIABLES
     ============================================= */
 
     *, *::before, *::after {
@@ -45,7 +45,7 @@
     }
 
     /* =============================================
-       CUSTOM SCROLLBAR
+        CUSTOM SCROLLBAR
     ============================================= */
 
     ::-webkit-scrollbar { width: 4px; }
@@ -53,7 +53,7 @@
     ::-webkit-scrollbar-thumb { background: var(--cyan2); border-radius: 2px; }
 
     /* =============================================
-       NAVIGATION
+        NAVIGATION
     ============================================= */
 
     nav {
@@ -99,7 +99,7 @@
     }
 
     /* =============================================
-       HERO SECTION
+        HERO SECTION
     ============================================= */
 
     #hero {
@@ -151,34 +151,19 @@
       max-width: 750px;
     }
 
-    /* ---- PROFILE PHOTO ----
-       ─────────────────────────────────────────────────────
-       HOW TO REPLACE YOUR PHOTO:
-         1. Put your photo file inside the  assets/images/  folder
-         2. Name it  profile.jpg  (or .png)
-         3. The image will display at 150 x 150 px as a circle
-         4. Recommended source image: 300 x 300 px square crop
-            focused on your face
-         5. To change the size, edit width/height in
-            .profile-photo  and  .profile-photo-ring below
-       ─────────────────────────────────────────────────────
-    */
-
     .profile-photo-wrapper {
       margin-bottom: 2rem;
       opacity: 0;
       animation: fadeUp 0.7s 0.1s forwards;
     }
 
-    /* The ring container — must match photo size + padding */
     .profile-photo-ring {
       position: relative;
-      width: 158px;   /* photo width (150) + 4px padding each side */
+      width: 158px;
       height: 158px;
       margin: 0 auto;
     }
 
-    /* Outer spinning gradient ring */
     .profile-photo-ring::before {
       content: '';
       position: absolute;
@@ -189,7 +174,6 @@
       z-index: 0;
     }
 
-    /* Inner reverse-spin glow ring */
     .profile-photo-ring::after {
       content: '';
       position: absolute;
@@ -201,8 +185,8 @@
     }
 
     .profile-photo {
-      width: 150px;       /* ← change this to resize */
-      height: 150px;      /* ← change this to resize (keep square) */
+      width: 150px;
+      height: 150px;
       border-radius: 50%;
       object-fit: cover;
       object-position: center top;
@@ -217,8 +201,6 @@
       from { transform: rotate(0deg); }
       to   { transform: rotate(360deg); }
     }
-
-    /* ---- HERO TEXT ---- */
 
     .hero-tag {
       font-family: 'JetBrains Mono', monospace;
@@ -357,7 +339,7 @@
     }
 
     /* =============================================
-       SHARED SECTION STYLES
+        SHARED SECTION STYLES
     ============================================= */
 
     section {
@@ -397,7 +379,6 @@
       background: var(--cyan);
     }
 
-    /* Scroll-reveal base state — JS adds .visible */
     .reveal {
       opacity: 0;
       transform: translateY(24px);
@@ -415,7 +396,7 @@
     }
 
     /* =============================================
-       ABOUT SECTION
+        ABOUT SECTION
     ============================================= */
 
     #about {
@@ -489,7 +470,7 @@
     }
 
     /* =============================================
-       EXPERIENCE SECTION
+        EXPERIENCE SECTION
     ============================================= */
 
     #experience {
@@ -575,7 +556,7 @@
     }
 
     /* =============================================
-       PROJECTS SECTION
+        PROJECTS SECTION
     ============================================= */
 
     #projects {
@@ -652,7 +633,7 @@
     }
 
     /* =============================================
-       EDUCATION SECTION
+        EDUCATION SECTION
     ============================================= */
 
     #education {
@@ -758,7 +739,7 @@
     }
 
     /* =============================================
-       CONTACT SECTION
+        CONTACT SECTION
     ============================================= */
 
     #contact {
@@ -831,7 +812,7 @@
     }
 
     /* =============================================
-       FOOTER
+        FOOTER
     ============================================= */
 
     footer {
@@ -848,7 +829,7 @@
     }
 
     /* =============================================
-       RESPONSIVE — MOBILE
+        RESPONSIVE — MOBILE
     ============================================= */
 
     @media (max-width: 700px) {
@@ -865,7 +846,6 @@
 </head>
 <body>
 
-  <!-- NAV -->
   <nav>
     <div class="nav-logo">SS/</div>
     <ul class="nav-links">
@@ -877,25 +857,11 @@
     </ul>
   </nav>
 
-  <!-- HERO -->
   <section id="hero">
     <div class="grid-bg"></div>
     <div class="glow-orb"></div>
 
     <div class="hero-content">
-
-      <!--
-        ══════════════════════════════════════════
-        PROFILE PHOTO — HOW TO REPLACE
-        ══════════════════════════════════════════
-        1. Create folder:   assets/images/
-        2. Put your photo:  assets/images/profile.jpg
-        3. Recommended:     300 x 300 px square, face centred
-        4. Displayed as:    150 x 150 px circle
-        5. To change size:  edit width/height in
-                            .profile-photo  (CSS above)
-        ══════════════════════════════════════════
-      -->
       <div class="profile-photo-wrapper">
         <div class="profile-photo-ring">
           <img
@@ -906,7 +872,7 @@
         </div>
       </div>
 
-      <p class="hero-tag">// ANDROID DEVELOPER</p>
+      <p class="hero-tag">// ANDROID DEVELOPER & PROJECT MANAGER</p>
       <h1 class="hero-name">Shubham<br><span>Srivastava</span></h1>
 
       <div class="typewriter-wrap">
@@ -914,8 +880,8 @@
       </div>
 
       <p class="hero-desc">
-        Experienced Android developer adept in Java and Kotlin. Passionate about
-        crafting user-friendly mobile solutions. Based in Prayagraj, India.
+        Expert Android developer and strategic Project Manager. Built 10+ live applications 
+        serving 24,000+ users with Java, Kotlin, and Python. Based in India.
       </p>
 
       <div class="hero-btns">
@@ -929,7 +895,6 @@
     </div>
   </section>
 
-  <!-- ABOUT -->
   <section id="about">
     <div class="container">
       <div class="about-grid">
@@ -937,13 +902,10 @@
         <div class="about-text reveal">
           <p class="section-label">01 / about</p>
           <h2 class="section-title">Who I Am</h2>
-          <p>I'm an <strong>Android Application Developer</strong> currently working at
-          N.V. Websoft Services Pvt. Ltd., building high-quality mobile solutions since 2022.</p>
-          <p>I thrive at the intersection of clean architecture and intuitive UX — writing code
-          that both developers and users love. With a background in <strong>Java, Kotlin</strong>,
-          and a versatile skill set across Python and web technologies, I bring full-stack
-          thinking to mobile development.</p>
-          <p>Always learning, always building.</p>
+          <p>I'm an <strong>Android Developer & Project Manager</strong> currently leading mobile initiatives at
+          N.V. Websoft Services Pvt. Ltd. (NVWINDIA) since 2022.</p>
+          <p>I specialize in crafting high-performance mobile ecosystems. My track record includes publishing **over 10 live applications** on the Google Play Store, currently maintaining an active user base of **24,000+ users**.</p>
+          <p>With a foundation in <strong>Java, Kotlin, and Python (Django)</strong>, I bridge the gap between complex backend architectures and intuitive mobile user experiences.</p>
         </div>
 
         <div class="reveal" style="transition-delay: 0.15s;">
@@ -954,8 +916,7 @@
             <span class="skill-pill">Python</span>
             <span class="skill-pill">PHP</span>
             <span class="skill-pill">JavaScript</span>
-            <span class="skill-pill">C Language</span>
-            <span class="skill-pill">C++</span>
+            <span class="skill-pill">C / C++</span>
           </div>
           <p class="skill-label">TOOLS &amp; FRAMEWORKS</p>
           <div class="tools-list">
@@ -963,8 +924,8 @@
             <span class="tool-pill">Django</span>
             <span class="tool-pill">Firebase</span>
             <span class="tool-pill">MySQL</span>
-            <span class="tool-pill">Git</span>
-            <span class="tool-pill">MS Office</span>
+            <span class="tool-pill">Git / GitHub</span>
+            <span class="tool-pill">MS Excel (Advanced)</span>
           </div>
         </div>
 
@@ -972,7 +933,6 @@
     </div>
   </section>
 
-  <!-- EXPERIENCE -->
   <section id="experience">
     <div class="container">
       <p class="section-label reveal">02 / experience</p>
@@ -983,14 +943,14 @@
           <div class="timeline-dot"></div>
           <div class="timeline-meta">
             <div>
-              <div class="timeline-role">Android Application Developer</div>
+              <div class="timeline-role">Android Developer & Project Manager</div>
               <div class="timeline-company">N.V. Websoft Services Pvt. Ltd.</div>
             </div>
             <span class="timeline-date">03/2022 — Present</span>
           </div>
-          <p class="timeline-desc">Working at an ISO 9001:2015 certified web design and software development company.
-          Collaborating with cross-functional teams to deliver high-quality mobile solutions.
-          Building robust Android apps using Java and Kotlin for clients across various industries.</p>
+          <p class="timeline-desc">Leading end-to-end development lifecycles for ISO 9001:2015 certified software solutions. 
+          Managing cross-functional teams to deliver ERP systems, B2B platforms, and consumer apps. 
+          Expert in integrating Razorpay gateways, Firebase real-time data, and RESTful APIs.</p>
         </div>
 
         <div class="timeline-item">
@@ -1010,7 +970,6 @@
     </div>
   </section>
 
-  <!-- PROJECTS -->
   <section id="projects">
     <div class="container">
       <p class="section-label reveal">03 / projects</p>
@@ -1019,45 +978,94 @@
       <div class="projects-grid">
         <div class="project-card" style="transition-delay: 0.00s;">
           <div class="project-num">// 01</div>
+          <div class="project-name">Learning Management System App</div>
+          <div class="project-tech">Java · Android Studio . Payment API</div>
+          <div class="project-desc">Scalable LMS Android app with interactive courses, real-time assessments, and integrated payment gateway.</div>
+        </div>
+        <div class="project-card" style="transition-delay: 0.02s;">
+          <div class="project-num">// 02</div>
+          <div class="project-name">Real Estate App</div>
+          <div class="project-tech">JavaScript · React Native · Payment API</div>
+          <div class="project-desc">End-to-end real estate Android app with property listings, lead management, and map integration.</div>
+        </div>
+        <div class="project-card" style="transition-delay: 0.04s;">
+          <div class="project-num">// 03</div>
+          <div class="project-name">E-commerce App</div>
+          <div class="project-tech">Java/Kotlin · Android Studio . Payment API</div>
+          <div class="project-desc">End-to-end e-commerce Android app with product listings, cart management, and integrated payment gateway.</div>
+        </div>
+
+        <div class="project-card" style="transition-delay: 0.06s;">
+          <div class="project-num">// 04</div>
+          <div class="project-name">B2B Distributor App</div>
+          <div class="project-tech">PHP · MySQLi</div>
+          <div class="project-desc">Custom B2B platform for general store sellers and distributors, handling bulk inventory and payments.</div>
+        </div>
+        <div class="project-card" style="transition-delay: 0.08s;">
+          <div class="project-num">// 05</div>
+          <div class="project-name">Hospital Management System</div>
+          <div class="project-tech">JavaScript · React Native · MySQL</div>
+          <div class="project-desc">Robust web software managing roles, patient records, and module-based administrative healthcare control.</div>
+        </div>
+        <div class="project-card" style="transition-delay: 0.10s;">
+          <div class="project-num">// 06</div>
+          <div class="project-name">Gym Management Ecosystem</div>
+          <div class="project-tech">Java · Python · Django</div>
+          <div class="project-desc">End-to-end ecosystem including ERP, web app, and dedicated mobile apps for trainers and customers.</div>
+        </div>
+        <div class="project-card" style="transition-delay: 0.12s;">
+          <div class="project-num">// 07</div>
+          <div class="project-name">Cold Storage ERP</div>
+          <div class="project-tech">PHP · MySQL</div>
+          <div class="project-desc">Comprehensive ERP for managing multiple cold storage facilities, farmer ledgers, and real-time inventory.</div>
+        </div>
+        <div class="project-card" style="transition-delay: 0.14s;">
+          <div class="project-num">// 08</div>
+          <div class="project-name">Real Estate Platform</div>
+          <div class="project-tech">JavaScript · React Native · Firebase</div>
+          <div class="project-desc">Specialized real estate solution developed for property management and client engagement for Delhi launches.</div>
+        </div>
+
+        <div class="project-card" style="transition-delay: 0.16s;">
+          <div class="project-num">// 09</div>
           <div class="project-name">Hostel Management System</div>
           <div class="project-tech">Python · Django</div>
           <div class="project-desc">Full-featured hostel management platform handling room allocation, student records, and administrative workflows.</div>
         </div>
-        <div class="project-card" style="transition-delay: 0.08s;">
-          <div class="project-num">// 02</div>
-          <div class="project-name">E-Commerce Platform</div>
+        <div class="project-card" style="transition-delay: 0.18s;">
+          <div class="project-num">// 10</div>
+          <div class="project-name">E-Commerce Web Platform</div>
           <div class="project-tech">Python · Django · Payment API</div>
           <div class="project-desc">End-to-end e-commerce web app with product listings, cart management, and integrated payment interface.</div>
         </div>
-        <div class="project-card" style="transition-delay: 0.16s;">
-          <div class="project-num">// 03</div>
+        <div class="project-card" style="transition-delay: 0.20s;">
+          <div class="project-num">// 11</div>
           <div class="project-name">Online Test Website</div>
           <div class="project-tech">Python · Django</div>
           <div class="project-desc">Dynamic online examination platform with timed tests, auto-evaluation, and result reporting.</div>
         </div>
-        <div class="project-card" style="transition-delay: 0.24s;">
-          <div class="project-num">// 04</div>
+        <div class="project-card" style="transition-delay: 0.22s;">
+          <div class="project-num">// 12</div>
           <div class="project-name">Enquiry Management App</div>
           <div class="project-tech">Java · Android Studio</div>
           <div class="project-desc">Native Android app for managing customer enquiries — built during internship at Ekaasha Technologies.</div>
         </div>
-        <div class="project-card" style="transition-delay: 0.32s;">
-          <div class="project-num">// 05</div>
+        <div class="project-card" style="transition-delay: 0.24s;">
+          <div class="project-num">// 13</div>
           <div class="project-name">Blog Website</div>
           <div class="project-tech">Python · Django</div>
           <div class="project-desc">Full-stack blog platform with content management, categories, user authentication, and a clean reading experience.</div>
         </div>
-        <div class="project-card" style="transition-delay: 0.40s;">
-          <div class="project-num">// 06</div>
+        <div class="project-card" style="transition-delay: 0.26s;">
+          <div class="project-num">// 14</div>
           <div class="project-name">Coaching Connect</div>
-          <div class="project-tech">PHP</div>
+          <div class="project-tech">PHP · MySQL</div>
           <div class="project-desc">Web platform connecting students with coaching institutes — listings, enquiries, and scheduling in one place.</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- EDUCATION -->
   <section id="education">
     <div class="container">
       <p class="section-label reveal">04 / education</p>
@@ -1065,16 +1073,16 @@
 
       <div class="edu-grid">
         <div class="edu-card" style="transition-delay: 0.00s;">
-          <div class="edu-degree">MCA</div>
-          <div class="edu-school">Integral University Lucknow</div>
+          <div class="edu-degree">MCA (Master of Computer Applications)</div>
+          <div class="edu-school">Integral University, Lucknow</div>
           <div class="edu-year">12/2020 — 11/2022</div>
           <div class="edu-score">82%
             <div class="score-bar"><div class="score-fill" data-width="82"></div></div>
           </div>
         </div>
         <div class="edu-card" style="transition-delay: 0.10s;">
-          <div class="edu-degree">BCA</div>
-          <div class="edu-school">Allahabad State University</div>
+          <div class="edu-degree">BCA (Bachelor of Computer Applications)</div>
+          <div class="edu-school">United Institute of Management (ASU)</div>
           <div class="edu-year">04/2016 — 04/2019</div>
           <div class="edu-score">62%
             <div class="score-bar"><div class="score-fill" data-width="62"></div></div>
@@ -1118,7 +1126,6 @@
     </div>
   </section>
 
-  <!-- CONTACT -->
   <section id="contact">
     <div class="container">
       <p class="section-label reveal">05 / contact</p>
@@ -1172,16 +1179,14 @@
     </div>
   </section>
 
-  <!-- FOOTER -->
   <footer>
-    <p>Designed &amp; built by <span>Shubham Srivastava</span> · <span>2025</span></p>
+    <p>Designed &amp; built by <span>Shubham Srivastava</span> · <span>2026</span> <a href="cv.html">CV</a></p>
   </footer>
 
-  <!-- JAVASCRIPT -->
   <script>
 
     // ---- TYPEWRITER ----
-    var roles = ['Android Developer', 'Java & Kotlin Expert', 'Mobile App Builder', 'Problem Solver'];
+    var roles = ['Android Developer', 'Project Manager', 'Java & Kotlin Expert', 'Full-Stack Problem Solver'];
     var roleIndex = 0;
     var charIndex = 0;
     var isDeleting = false;
