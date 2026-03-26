@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shubham Srivastava — CV</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=JetBrains+Mono:wght@400;600&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #060a0f;
+      --sidebar-bg: #0c1118;
+      --cyan: #00e5ff;
+      --text: #e8edf5;
+      --muted: #94a3b8;
+      --border: rgba(0, 229, 255, 0.2);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Outfit', sans-serif;
+      line-height: 1.4;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    /* A4 Page Setup */
+    .page {
+      width: 210mm;
+      height: 297mm;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      background: var(--bg);
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+
+    /* Sidebar Styles */
+    aside {
+      background: var(--sidebar-bg);
+      padding: 30px 20px;
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+    }
+
+    .profile-img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid var(--cyan);
+      margin: 0 auto 10px;
+      display: block;
+      object-fit: cover;
+    }
+
+    h3 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 0.8rem;
+      color: var(--cyan);
+      letter-spacing: 2px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .contact-item { margin-bottom: 8px; font-size: 0.8rem; }
+    .contact-label { color: var(--cyan); font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; display: block; }
+
+    .pill-box { display: flex; flex-wrap: wrap; gap: 5px; }
+    .pill {
+      background: rgba(0, 229, 255, 0.1);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 3px;
+      font-size: 0.7rem;
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--cyan);
+    }
+
+    .edu-item { margin-bottom: 12px; }
+    .edu-degree { font-weight: 600; font-size: 0.85rem; color: var(--text); }
+    .edu-meta { font-size: 0.75rem; color: var(--muted); }
+
+    /* Main Content Styles */
+    main { padding: 40px; }
+
+    header { margin-bottom: 30px; }
+    .name { font-family: 'Orbitron', sans-serif; font-size: 2.2rem; line-height: 1; margin-bottom: 5px; }
+    .name span { color: var(--cyan); }
+    .title { font-family: 'JetBrains Mono', monospace; color: var(--cyan); font-size: 0.9rem; letter-spacing: 3px; }
+
+    .summary { font-size: 0.9rem; color: var(--muted); margin-bottom: 30px; }
+
+    .section-head {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 1rem;
+      color: var(--text);
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .section-head::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+
+    .exp-item { margin-bottom: 20px; }
+    .exp-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px; }
+    .role { font-weight: 600; font-size: 1rem; }
+    .company { color: var(--cyan); font-weight: 500; font-size: 0.9rem; }
+    .date { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: var(--muted); }
+    .exp-desc { font-size: 0.85rem; color: var(--muted); list-style: inside double-circle; }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+    .project-card {
+      background: rgba(255,255,255,0.03);
+      padding: 12px;
+      border-left: 2px solid var(--cyan);
+    }
+    .project-name { font-weight: 600; font-size: 0.85rem; margin-bottom: 4px; }
+    .project-desc { font-size: 0.75rem; color: var(--muted); line-height: 1.3; }
+
+    /* Print Controls */
+    @media print {
+      body { background: white; }
+      .page { box-shadow: none; margin: 0; border: none; }
+      .btn-print { display: none; }
+    }
+
+    .btn-print {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      padding: 12px 25px;
+      background: var(--cyan);
+      color: black;
+      border: none;
+      border-radius: 50px;
+      font-family: 'Orbitron', sans-serif;
+      font-weight: bold;
+      cursor: pointer;
+      z-index: 1000;
+      box-shadow: 0 5px 15px rgba(0,229,255,0.4);
+    }
+
+
+    
+
+    /* QR Code Layout */
+.qr-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100;
+  margin-top: 0 !important; /* Forces zero margin from top */
+  padding-top: 0 !important; /* Forces zero padding from top */
+  padding-bottom: 2rem;
+}
+
+.qr-frame {
+  position: relative;
+  width: 120px; /* Scaled down for better UI, but maintains 1:1 ratio */
+  height: 120px;
+  background: white; /* Ensures QR is readable on dark theme */
+  padding: 10px;
+  border: 1px solid var(--cyan);
+  box-shadow: var(--glow);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Custom Corners for the QR Frame */
+.qr-frame::before, .qr-frame::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border: 3px solid var(--green);
+  z-index: 2;
+}
+
+.qr-frame::before { top: -5px; left: -5px; border-right: none; border-bottom: none; }
+.qr-frame::after { bottom: -5px; right: -5px; border-left: none; border-top: none; }
+
+.qr-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.qr-caption {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--cyan);
+  letter-spacing: 2px;
+  margin-top: 1.5rem;
+  opacity: 0.8;
+}
+
+/* Hover Effect */
+.qr-frame:hover {
+  transform: scale(1.02);
+  border-color: var(--green);
+  transition: all 0.3s ease;
+}
+
+/* Decorative tech corners */
+ 
+  </style>
+</head>
+<body>
+
+  <button class="btn-print" onclick="window.print()">Print PDF</button>
+
+  <div class="page">
+    <aside>
+      <img src="assets/images/shubh.jpg" alt="Profile" class="profile-img">
+      
+      <section>
+        <h3>Contact</h3>
+        <div class="contact-item">
+          <span class="contact-label">EMAIL</span>
+          2000shubham.srivastava@gmail.com
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">PHONE</span>
+          +91 9616371009
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">LOCATION</span>
+          Prayagraj, UP, India
+        </div>
+      </section>
+
+      <section>
+        <h3>Core Skills</h3>
+        <div class="pill-box">
+          <span class="pill">Kotlin</span>
+          <span class="pill">Java</span>
+          <span class="pill">Android SDK</span>
+          <span class="pill">Firebase</span>
+          <span class="pill">Django</span>
+          <span class="pill">REST APIs</span>
+          <span class="pill">MySQL</span>
+          <span class="pill">Git</span>
+        </div>
+      </section>
+
+      <section>
+        <h3>Education</h3>
+        <div class="edu-item">
+          <div class="edu-degree">MCA (82%)</div>
+          <div class="edu-meta">Integral University, Lucknow</div>
+          <div class="edu-meta">2020 — 2022</div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-degree">BCA (62%)</div>
+          <div class="edu-meta">United Institute (ASU)</div>
+          <div class="edu-meta">2016 — 2019</div>
+        </div>
+      </section>
+
+      <section>
+        <h3>Certifications</h3>
+        <div class="edu-item">
+          <div class="edu-degree" style="font-size: 0.75rem;">Django Web Dev</div>
+          <div class="edu-meta">MySirg.com</div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-degree" style="font-size: 0.75rem;">PHP Training</div>
+          <div class="edu-meta">CETPA Lucknow</div>
+        </div>
+         <div class="edu-item">
+          <div class="edu-degree" style="font-size: 0.75rem;">Employability Skills Training</div>
+          <div class="edu-meta">Mahindra Pride Classrooms</div>
+        </div>
+      </section>
+
+    
+ <div class="qr-container reveal">
+  <div class="qr-frame">
+    <img src="assets/images/myCvQr.png" alt="Scan My Portfolio" class="qr-image">
+    <div class="frame-glitch"></div>
+  </div>
+  
+</div>
+ 
+
+    </aside>
+
+    <main>
+      <header>
+        <h1 class="name">Shubham <span>Srivastava</span></h1>
+        <div class="title">Android Developer & Project Manager</div>
+      </header>
+
+      <p class="summary">
+        Innovative Android Developer with 3+ years of experience at NVWebsoft. Expert in Kotlin/Java with a proven track record of publishing 10+ apps serving 24,000+ users. Skilled in bridging technical architecture with project management.
+      </p>
+
+      <div class="section-head">Experience</div>
+      
+      <div class="exp-item">
+        <div class="exp-header">
+          <span class="role">Android Dev & Project Manager</span>
+          <span class="date">2022 — Present</span>
+        </div>
+        <div class="company">N.V. Websoft Services Pvt. Ltd.</div>
+        <div class="exp-desc">
+          • Led development of scalable B2B and ERP mobile solutions.<br>
+          • Managed full app lifecycles using Agile/Scrum methodologies.<br>
+          • Integrated Razorpay, Firebase, and complex RESTful APIs.
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-header">
+          <span class="role">Android Developer Intern</span>
+          <span class="date">2019</span>
+        </div>
+        <div class="company">Ekaasha Technologies</div>
+        <div class="exp-desc">
+          • Built Enquiry Management app utilizing Java and Android Studio.<br>
+          • Optimized UI components for enhanced user engagement.
+        </div>
+      </div>
+
+      <div class="section-head">Key Projects</div>
+      <div class="projects-grid">
+        
+        <div class="project-card">
+          <div class="project-name">Gym Management Ecosystem</div>
+          <div class="project-desc">End-to-end ecosystem including ERP, web app, and dedicated mobile apps for trainers and customers.</div>
+        </div>
+        <div class="project-card">
+          <div class="project-name">E-Commerce Web Platform</div>
+          <div class="project-desc">End-to-end e-commerce app with product listings, cart management, and integrated payment interface.</div>
+        </div> <div class="project-card">
+          <div class="project-name">LMS Android App</div>
+          <div class="project-desc">Scalable LMS app with interactive courses, real-time assessments, and integrated payment gateway.</div>
+        </div>
+        <div class="project-card">
+          <div class="project-name">Real Estate Platform</div>
+          <div class="project-desc">End-to-end real estate app with property listings, lead management, and map integration.</div>
+        </div>
+        <div class="project-card">
+          <div class="project-name">B2B Distributor App</div>
+          <div class="project-desc">Custom platform for store sellers handling bulk inventory, distributor orders, and payments.</div>
+        </div>
+        <div class="project-card">
+          <div class="project-name">Cold Storage ERP</div>
+          <div class="project-desc">Comprehensive Django-based ERP managing multiple facilities, farmer ledgers, and expenses.</div>
+        </div>
+      </div>
+
+      <div class="section-head" style="margin-top:20px;">Achievements</div>
+      <div class="exp-desc" style="margin-top:5px;">
+        • Successfully published **10+ live applications** on Google Play Store.<br>
+        • Managed active user base of **24,000+ users** with 99% crash-free rate.<br>
+        • Received professional recognition award at Delhi tech event (Feb 2026).
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>
